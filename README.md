@@ -93,6 +93,16 @@
 
 ---
 
+### Proyecto principal: agentwall
+
+<p>
+  <a href="https://github.com/Erothan-11/agentwall"><img src="https://img.shields.io/badge/agentwall-defensa_frente_a_crawlers_y_agentes_IA-B22222?style=for-the-badge&logo=python&logoColor=white" /></a>
+</p>
+
+Proyecto en desarrollo continuo para ver, verificar, engañar y bloquear crawlers de IA y agentes ofensivos autónomos. Fase 1 publicada: analisis de logs con verificacion de bots por rangos IP oficiales y reverse DNS, deteccion de impostores y puntuacion de comportamiento. Siguientes fases: política, trampas, respuesta automatica, host y red.
+
+---
+
 ### Security Toolkit
 
 Herramientas propias de ciberseguridad para auditoria, pentesting, respuesta a incidentes y hardening.
@@ -167,13 +177,6 @@ Herramientas propias de ciberseguridad para auditoria, pentesting, respuesta a i
   <sub>Secretos filtrados en repos + hook pre-commit</sub>
 </td>
 <td align="center" width="25%">
-  <a href="https://github.com/Erothan-11/wp-sentinel">
-    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br>
-    <b>wp-sentinel</b>
-  </a><br>
-  <sub>Integridad WordPress e indicadores de malware</sub>
-</td>
-<td align="center" width="25%">
   <a href="https://github.com/Erothan-11/ssh-key-audit">
     <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br>
     <b>ssh-key-audit</b>
@@ -187,6 +190,75 @@ Herramientas propias de ciberseguridad para auditoria, pentesting, respuesta a i
   </a><br>
   <sub>Cabeceras de seguridad HTTP con nota</sub>
 </td>
+<td align="center" width="25%">
+  <a href="https://github.com/Erothan-11/mailauth-check">
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br>
+    <b>mailauth-check</b>
+  </a><br>
+  <sub>SPF, DKIM, DMARC, MTA-STS de un dominio</sub>
+</td>
+</tr>
+</table>
+
+---
+
+### WordPress & WooCommerce
+
+Seguridad y operacion de tiendas WordPress/WooCommerce en produccion.
+
+<table>
+<tr>
+<td align="center" width="25%">
+  <a href="https://github.com/Erothan-11/wp-sentinel">
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br>
+    <b>wp-sentinel</b>
+  </a><br>
+  <sub>Integridad WordPress e indicadores de malware</sub>
+</td>
+<td align="center" width="25%">
+  <a href="https://github.com/Erothan-11/wp-probe-guard">
+    <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" /><br>
+    <b>wp-probe-guard</b>
+  </a><br>
+  <sub>Plugin: bloquea sondeos, rafagas 404 y scrapers</sub>
+</td>
+<td align="center" width="25%">
+  <a href="https://github.com/Erothan-11/wp-hardening-lite">
+    <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" /><br>
+    <b>wp-hardening-lite</b>
+  </a><br>
+  <sub>Plugin: cabeceras, anti-enumeracion, login throttle</sub>
+</td>
+<td align="center" width="25%">
+  <a href="https://github.com/Erothan-11/fail2ban-wordpress">
+    <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" /><br>
+    <b>fail2ban-wordpress</b>
+  </a><br>
+  <sub>Filtros y jails fail2ban para WordPress y Traefik</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="25%">
+  <a href="https://github.com/Erothan-11/wp-safe-update">
+    <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" /><br>
+    <b>wp-safe-update</b>
+  </a><br>
+  <sub>Updates nocturnos con backup, health check y rollback</sub>
+</td>
+<td align="center" width="25%">
+  <a href="https://github.com/Erothan-11/wc-stock-signal">
+    <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" /><br>
+    <b>wc-stock-signal</b>
+  </a><br>
+  <sub>Plugin WooCommerce: semaforo de stock</sub>
+</td>
+<td align="center" width="25%">
+  <a href="https://github.com/Erothan-11/wc-csv-sync">
+    <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" /><br>
+    <b>wc-csv-sync</b>
+  </a><br>
+  <sub>Plugin WooCommerce: precios/stock por CSV con preview</sub>
+</td>
 </tr>
 </table>
 
@@ -198,40 +270,49 @@ Utilidades para diseño de red, cambios de firewall y diagnostico.
 
 <table>
 <tr>
-<td align="center" width="20%">
+<td align="center" width="33%">
   <a href="https://github.com/Erothan-11/subnet-planner">
     <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br>
     <b>subnet-planner</b>
   </a><br>
   <sub>Planificador VLSM y calculadora IP</sub>
 </td>
-<td align="center" width="20%">
+<td align="center" width="33%">
   <a href="https://github.com/Erothan-11/port-matrix">
     <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br>
     <b>port-matrix</b>
   </a><br>
   <sub>Matriz de alcance TCP antes/despues de un cambio</sub>
 </td>
-<td align="center" width="20%">
+<td align="center" width="33%">
   <a href="https://github.com/Erothan-11/mtu-probe">
     <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br>
     <b>mtu-probe</b>
   </a><br>
   <sub>Descubrimiento de MTU de ruta (PPPoE, VPN)</sub>
 </td>
-<td align="center" width="20%">
+</tr>
+<tr>
+<td align="center" width="33%">
   <a href="https://github.com/Erothan-11/lan-inventory">
     <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br>
     <b>lan-inventory</b>
   </a><br>
   <sub>Inventario LAN: ping, ARP, cambios de MAC</sub>
 </td>
-<td align="center" width="20%">
-  <a href="https://github.com/Erothan-11/mailauth-check">
+<td align="center" width="33%">
+  <a href="https://github.com/Erothan-11/netcfg-backup">
     <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br>
-    <b>mailauth-check</b>
+    <b>netcfg-backup</b>
   </a><br>
-  <sub>SPF, DKIM, DMARC, MTA-STS de un dominio</sub>
+  <sub>Backup de configs de switches y firewalls a git</sub>
+</td>
+<td align="center" width="33%">
+  <a href="https://github.com/Erothan-11/csv2fw">
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br>
+    <b>csv2fw</b>
+  </a><br>
+  <sub>CSV a FortiOS, nftables, iptables y pfSense</sub>
 </td>
 </tr>
 </table>
@@ -244,33 +325,49 @@ Automatizacion de tareas, backups y vigilancia de servicios.
 
 <table>
 <tr>
-<td align="center" width="25%">
+<td align="center" width="33%">
   <a href="https://github.com/Erothan-11/runwatch">
     <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" /><br>
     <b>runwatch</b>
   </a><br>
   <sub>Wrapper de cron: lock, timeout y alertas</sub>
 </td>
-<td align="center" width="25%">
+<td align="center" width="33%">
   <a href="https://github.com/Erothan-11/backup-rotate">
     <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" /><br>
     <b>backup-rotate</b>
   </a><br>
   <sub>Backups con rotacion GFS y cifrado</sub>
 </td>
-<td align="center" width="25%">
+<td align="center" width="33%">
   <a href="https://github.com/Erothan-11/uptime-pulse">
     <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br>
     <b>uptime-pulse</b>
   </a><br>
   <sub>Monitor de uptime con pagina de estado</sub>
 </td>
-<td align="center" width="25%">
+</tr>
+<tr>
+<td align="center" width="33%">
   <a href="https://github.com/Erothan-11/cert-watch">
     <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br>
     <b>cert-watch</b>
   </a><br>
   <sub>Caducidad de certificados TLS</sub>
+</td>
+<td align="center" width="33%">
+  <a href="https://github.com/Erothan-11/docker-oom-watch">
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br>
+    <b>docker-oom-watch</b>
+  </a><br>
+  <sub>OOM en contenedores + IPs culpables</sub>
+</td>
+<td align="center" width="33%">
+  <a href="https://github.com/Erothan-11/cron2timer">
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br>
+    <b>cron2timer</b>
+  </a><br>
+  <sub>Crontab a timers de systemd</sub>
 </td>
 </tr>
 </table>
