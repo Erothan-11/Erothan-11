@@ -48,8 +48,6 @@
 ![Elastic](https://img.shields.io/badge/Elastic-005571?style=flat-square&logo=elastic&logoColor=white)
 ![Burp](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=flat-square&logoColor=white)
-![Soffid](https://img.shields.io/badge/Soffid_IAM-6C3483?style=flat-square&logoColor=white)
-
 **Scripting & Dev**
 
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
@@ -109,11 +107,11 @@ Herramientas propias de ciberseguridad para auditoria, pentesting, respuesta a i
   <sub>Auditoria de seguridad Linux en 10 categorias</sub>
 </td>
 <td align="center" width="25%">
-  <a href="https://github.com/Erothan-11/recon-tool">
-    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br>
-    <b>recon-tool</b>
+  <a href="https://github.com/Erothan-11/linux-hardening">
+    <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" /><br>
+    <b>linux-hardening</b>
   </a><br>
-  <sub>Reconocimiento automatizado con 6 modulos</sub>
+  <sub>Hardening CIS automatizado, 9 modulos</sub>
 </td>
 <td align="center" width="25%">
   <a href="https://github.com/Erothan-11/incident-response">
@@ -123,25 +121,25 @@ Herramientas propias de ciberseguridad para auditoria, pentesting, respuesta a i
   <sub>Recoleccion de evidencias RFC 3227</sub>
 </td>
 <td align="center" width="25%">
-  <a href="https://github.com/Erothan-11/linux-hardening">
-    <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" /><br>
-    <b>linux-hardening</b>
-  </a><br>
-  <sub>Hardening CIS automatizado, 9 modulos</sub>
-</td>
-</tr>
-<tr>
-<td align="center" width="25%">
   <a href="https://github.com/Erothan-11/log-analyzer">
     <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" /><br>
     <b>log-analyzer</b>
   </a><br>
   <sub>Analisis de logs: brute force, SQLi, XSS</sub>
 </td>
+</tr>
+<tr>
+<td align="center" width="25%">
+  <a href="https://github.com/Erothan-11/recon-tool">
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br>
+    <b>recon-tool</b>
+  </a><br>
+  <sub>Reconocimiento automatizado con 6 modulos</sub>
+</td>
 <td align="center" width="25%">
   <a href="https://github.com/Erothan-11/docker-security-scanner">
     <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" /><br>
-    <b>docker-scanner</b>
+    <b>docker-security-scanner</b>
   </a><br>
   <sub>Scanner de seguridad Docker</sub>
 </td>
@@ -160,6 +158,121 @@ Herramientas propias de ciberseguridad para auditoria, pentesting, respuesta a i
   <sub>Auditor de passwords y politicas</sub>
 </td>
 </tr>
+<tr>
+<td align="center" width="25%">
+  <a href="https://github.com/Erothan-11/secret-sweep">
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br>
+    <b>secret-sweep</b>
+  </a><br>
+  <sub>Secretos filtrados en repos + hook pre-commit</sub>
+</td>
+<td align="center" width="25%">
+  <a href="https://github.com/Erothan-11/wp-sentinel">
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br>
+    <b>wp-sentinel</b>
+  </a><br>
+  <sub>Integridad WordPress e indicadores de malware</sub>
+</td>
+<td align="center" width="25%">
+  <a href="https://github.com/Erothan-11/ssh-key-audit">
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br>
+    <b>ssh-key-audit</b>
+  </a><br>
+  <sub>Auditoria de claves SSH y permisos</sub>
+</td>
+<td align="center" width="25%">
+  <a href="https://github.com/Erothan-11/headers-check">
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br>
+    <b>headers-check</b>
+  </a><br>
+  <sub>Cabeceras de seguridad HTTP con nota</sub>
+</td>
+</tr>
+</table>
+
+---
+
+### Redes & DNS
+
+Utilidades para diseño de red, cambios de firewall y diagnostico.
+
+<table>
+<tr>
+<td align="center" width="20%">
+  <a href="https://github.com/Erothan-11/subnet-planner">
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br>
+    <b>subnet-planner</b>
+  </a><br>
+  <sub>Planificador VLSM y calculadora IP</sub>
+</td>
+<td align="center" width="20%">
+  <a href="https://github.com/Erothan-11/port-matrix">
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br>
+    <b>port-matrix</b>
+  </a><br>
+  <sub>Matriz de alcance TCP antes/despues de un cambio</sub>
+</td>
+<td align="center" width="20%">
+  <a href="https://github.com/Erothan-11/mtu-probe">
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br>
+    <b>mtu-probe</b>
+  </a><br>
+  <sub>Descubrimiento de MTU de ruta (PPPoE, VPN)</sub>
+</td>
+<td align="center" width="20%">
+  <a href="https://github.com/Erothan-11/lan-inventory">
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br>
+    <b>lan-inventory</b>
+  </a><br>
+  <sub>Inventario LAN: ping, ARP, cambios de MAC</sub>
+</td>
+<td align="center" width="20%">
+  <a href="https://github.com/Erothan-11/mailauth-check">
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br>
+    <b>mailauth-check</b>
+  </a><br>
+  <sub>SPF, DKIM, DMARC, MTA-STS de un dominio</sub>
+</td>
+</tr>
+</table>
+
+---
+
+### Ops & Monitorizacion
+
+Automatizacion de tareas, backups y vigilancia de servicios.
+
+<table>
+<tr>
+<td align="center" width="25%">
+  <a href="https://github.com/Erothan-11/runwatch">
+    <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" /><br>
+    <b>runwatch</b>
+  </a><br>
+  <sub>Wrapper de cron: lock, timeout y alertas</sub>
+</td>
+<td align="center" width="25%">
+  <a href="https://github.com/Erothan-11/backup-rotate">
+    <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" /><br>
+    <b>backup-rotate</b>
+  </a><br>
+  <sub>Backups con rotacion GFS y cifrado</sub>
+</td>
+<td align="center" width="25%">
+  <a href="https://github.com/Erothan-11/uptime-pulse">
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br>
+    <b>uptime-pulse</b>
+  </a><br>
+  <sub>Monitor de uptime con pagina de estado</sub>
+</td>
+<td align="center" width="25%">
+  <a href="https://github.com/Erothan-11/cert-watch">
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br>
+    <b>cert-watch</b>
+  </a><br>
+  <sub>Caducidad de certificados TLS</sub>
+</td>
+</tr>
 </table>
 
 ---
@@ -170,48 +283,40 @@ Herramientas de uso general y proyectos personales.
 
 <table>
 <tr>
-<td align="center" width="25%">
+<td align="center" width="20%">
   <a href="https://github.com/Erothan-11/ctf-toolkit">
     <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br>
     <b>ctf-toolkit</b>
   </a><br>
-  <sub>Swiss Army knife para CTFs</sub>
+  <sub>Utilidades para CTFs: crypto, stego, web</sub>
 </td>
-<td align="center" width="25%">
+<td align="center" width="20%">
   <a href="https://github.com/Erothan-11/password-generator">
     <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br>
     <b>password-generator</b>
   </a><br>
   <sub>Generador de passwords con GUI</sub>
 </td>
-<td align="center" width="25%">
+<td align="center" width="20%">
   <a href="https://github.com/Erothan-11/selene-cleaner">
     <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br>
     <b>selene-cleaner</b>
   </a><br>
   <sub>Limpiador de metadatos PDF/DOCX</sub>
 </td>
-<td align="center" width="25%">
+<td align="center" width="20%">
   <a href="https://github.com/Erothan-11/rpg-dice-roller">
     <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" /><br>
     <b>rpg-dice-roller</b>
   </a><br>
   <sub>Dados RPG + generador NPCs</sub>
 </td>
-</tr>
-<tr>
-<td align="center" width="25%">
+<td align="center" width="20%">
   <a href="https://github.com/Erothan-11/initiative-tracker">
     <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" /><br>
     <b>initiative-tracker</b>
   </a><br>
   <sub>Tracker de iniciativa para combate RPG</sub>
-</td>
-<td align="center" width="25%">
-</td>
-<td align="center" width="25%">
-</td>
-<td align="center" width="25%">
 </td>
 </tr>
 </table>
