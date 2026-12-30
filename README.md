@@ -436,6 +436,6 @@ Herramientas de uso general y proyectos personales.
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Erothan-11&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9&hide=contribs" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Erothan-11&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9" height="150" />
+  <img src="assets/stats.svg" height="150" alt="Estadísticas de GitHub" />
+  <img src="assets/langs.svg" height="150" alt="Lenguajes más usados" />
 </p>
