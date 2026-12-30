@@ -1,0 +1,29 @@
+# Copyright (c) 2026 Fran Rudes (@Erothan-11)
+# SPDX-License-Identifier: GPL-3.0-or-later
+name: profile cards
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build cards
+        run: python3 scripts/stats.py assets
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit if changed
+        run: |
+          git diff --quiet -- assets && exit 0
+          git config user.name "erothan-11"
+          git config user.email "${{ github.repository_owner_id }}+erothan-11@users.noreply.github.com"
+          git add assets
+          git commit -m "Update profile cards"
+          git push
