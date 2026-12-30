@@ -97,9 +97,24 @@
 
 <p>
   <a href="https://github.com/Erothan-11/agentwall"><img src="https://img.shields.io/badge/agentwall-defensa_frente_a_crawlers_y_agentes_IA-B22222?style=for-the-badge&logo=python&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/Python_3.8+-stdlib_only-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/GPL--3.0-licencia-555555?style=for-the-badge" />
 </p>
 
-Proyecto en desarrollo continuo para ver, verificar, engañar y bloquear crawlers de IA y agentes ofensivos autónomos. Fase 1 publicada: analisis de logs con verificacion de bots por rangos IP oficiales y reverse DNS, deteccion de impostores y puntuacion de comportamiento. Siguientes fases: política, trampas, respuesta automatica, host y red.
+Defensa por capas frente a crawlers de IA, agentes autónomos ofensivos y los abusos que ya no parecen bots: ver quién entra, verificarlo, engañarlo, frenarlo y vigilar también a los agentes propios. Python sin dependencias, pensado para servidores reales y probado contra tráfico real.
+
+<table>
+<tr><td><b>1 · detect</b></td><td>Análisis de logs: bots de IA verificados por rangos oficiales y reverse DNS, impostores, tráfico oculto y puntuación de comportamiento</td></tr>
+<tr><td><b>2 · policy</b></td><td>Una política compilada a robots.txt, ai.txt, llms.txt, nginx, Apache, Traefik, nftables y Cloudflare</td></tr>
+<tr><td><b>3 · traps + canary</b></td><td>Cebos, laberinto de coste limitado, sumidero de escáneres y tokens canario que avisan al usarse</td></tr>
+<tr><td><b>4 · respond</b></td><td>Baneos con caducidad y motivo (nftables, ipset, fail2ban, CrowdSec, nginx, Cloudflare) con raíles de seguridad: modo informe, bots verificados nunca, protección anti-bloqueo de SSH</td></tr>
+<tr><td><b>5 · exposure + vpatch</b></td><td>Escaneo externo de lo propio y parches virtuales en minutos para software con vulnerabilidades explotadas (CISA KEV, EPSS, OSV)</td></tr>
+<tr><td><b>6 · guard</b></td><td>Credential stuffing, spraying y fuerza bruta en cualquier aplicación web y en SSH, correo, FTP, bases de datos, VPN y RDP; card testing, cupones, registros falsos, robo de cuenta, bots de carrito y monitores de reposición</td></tr>
+<tr><td><b>7 · host + backup</b></td><td>Honeytokens, detección de agentes en el servidor (salida a APIs de IA, CLIs sin aprobaciones) e integridad de copias</td></tr>
+<tr><td><b>8 · mcp-audit + keywatch</b></td><td>Auditoría de configuraciones MCP y de agentes, pins de herramientas, escaneo de repos antes de abrirlos y alarmas de fuga y gasto de claves de IA</td></tr>
+<tr><td><b>9 · decoys + netwatch</b></td><td>Servicios señuelo de red y OT, servidores MCP falsos y detección de escaneo interno</td></tr>
+<tr><td><b>10 · guardrails</b></td><td>Control en tiempo real de agentes propios: hooks para Claude Code, Codex y Gemini CLI, proxy MCP que detecta herramientas cambiadas a mitad de sesión, allowlist de salida, secretos ocultados en resultados y log de auditoría encadenado</td></tr>
+</table>
 
 ---
 
